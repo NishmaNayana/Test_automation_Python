@@ -1,0 +1,19 @@
+2026-03-29 22:30:18,472: WARNING: Add: 20 + 10 = 30
+2026-03-29 22:30:18,472: DEBUG: Sub: 20 - 10 = 10
+2026-03-29 22:30:18,472: DEBUG: Mul: 20 * 10 = 200
+2026-03-29 22:30:18,472: DEBUG: Div: 20 / 10 = 2.0
+2026-03-29 22:32:43,463: __main__: WARNING: Add: 20 + 10 = 30
+2026-03-29 22:32:43,463: __main__: DEBUG: Sub: 20 - 10 = 10
+2026-03-29 22:32:43,463: __main__: DEBUG: Mul: 20 * 10 = 200
+2026-03-29 22:32:43,463: __main__: DEBUG: Div: 20 / 10 = 2.0
+2026-03-29 22:34:49,763: __main__: ERROR: Divide by zero failed
+2026-03-29 22:35:40,310: __main__: ERROR: Divide by zero failed
+Traceback (most recent call last):
+  File "/Users/nnayana/PycharmProjects/PythonProject/logging_demo/log_basics.py", line 44, in divide
+    return x / y
+ZeroDivisionError: division by zero
+2026-03-29 22:37:05,614: __main__: ERROR: Divide by zero failed
+Traceback (most recent call last):
+  File "/Users/nnayana/PycharmProjects/PythonProject/logging_demo/log_basics.py", line 48, in divide
+    return x / y
+ZeroDivisionError: division by zero
